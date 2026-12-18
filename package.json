@@ -48,9 +48,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/juanfsanchez91-boop/youtube-upload-date.git"
+    "url": "git+https://github.com/embedfinder/youtube-upload-date.git"
   },
   "bugs": {
-    "url": "https://github.com/juanfsanchez91-boop/youtube-upload-date/issues"
+    "url": "https://github.com/embedfinder/youtube-upload-date/issues"
   }
 }
